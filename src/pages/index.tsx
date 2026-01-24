@@ -1,43 +1,49 @@
-import type {ReactNode} from 'react';
-import clsx from 'clsx';
+import React, { ReactElement } from 'react';
+import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
-import Heading from '@theme/Heading';
-
 import styles from './index.module.css';
 
-function HomepageHeader() {
-  const {siteConfig} = useDocusaurusContext();
-  return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
-      <div className="container">
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
-        </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
-          </Link>
-        </div>
-      </div>
-    </header>
-  );
-}
+// 💎 Data: Define your Stepping Stones here
+const Lessons = [
+  { title: '🌱 Learning Garden', path: '/docs/syntax/logic', desc: 'Start your journey here.' },
+  { title: '🍵 Tea Time', path: '/docs/culture/manners', desc: 'Learn the rules of politeness.' },
+  { title: '🌾 田野 The Field', path: '/docs/field/intro', desc: 'Enter the wild world of slang.' },
+];
 
-export default function Home(): ReactNode {
+export default function HomepageFeatures(): ReactElement {
   const {siteConfig} = useDocusaurusContext();
+
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
-      <HomepageHeader />
-      <main>
-        <HomepageFeatures />
+      title={`Welcome to ${siteConfig.title}`}
+      description="Learn Mandarin in the Garden">
+      
+      {/* The Main Container */}
+      <main className={styles.gardenContainer}>
+        
+        {/* 🌸 The "Genshin" Glass Header */}
+        <div className={styles.glassHeader}>
+          <h1 className="hero__title">Taozi•Hanyu</h1>
+          <p className="hero__subtitle">来跟我一起学汉语吧!</p>
+        </div>
+
+        {/* 🪨 The Stepping Stones Path */}
+        <div className={styles.pathContainer}>
+          {Lessons.map((lesson, idx) => (
+            <Link 
+              key={idx} 
+              to={lesson.path} 
+              className={styles.steppingStone}
+            >
+              <div className={styles.stoneInner}>
+                <h3>{lesson.title}</h3>
+                <p>{lesson.desc}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+
       </main>
     </Layout>
   );

@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'TaoziHanyu',
+  title: 'Taozi•Hanyu',
   tagline: '来跟我一起学汉语吧!',
   favicon: 'img/TaoziLogo.png',
 
@@ -75,9 +75,9 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'My Site',
+      title: 'Taozi•Hanyu',
       logo: {
-        alt: 'My Site Logo',
+        alt: 'TaoziHanyu Logo',
         src: 'img/TaoziLogo.png',
       },
       items: [
@@ -117,11 +117,7 @@ const config: Config = {
             {
               label: 'Discord',
               href: 'https://discordapp.com/invite/docusaurus',
-            },
-            {
-              label: 'X',
-              href: 'https://x.com/docusaurus',
-            },
+            }
           ],
         },
         {
