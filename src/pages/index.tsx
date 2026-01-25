@@ -16,7 +16,7 @@ export default function HomepageFeatures(): ReactElement {
 
   return (
     <Layout
-      title={`Welcome to ${siteConfig.title}`}
+      title="Learn Mandarin"
       description="Learn Mandarin in the Garden">
       
       {/* The Main Container */}
@@ -25,7 +25,10 @@ export default function HomepageFeatures(): ReactElement {
         {/* 🌸 The "Genshin" Glass Header */}
         <div className={styles.glassHeader}>
           <h1 className="hero__title">Taozi•Hanyu</h1>
-          <p className="hero__subtitle">来跟我一起学汉语吧!</p>
+          <p className="hero__subtitle">
+          <span className="translation-tooltip" data-tooltip="Come learn Chinese with me!">
+            来跟我一起学汉语吧!</span>
+          </p>
         </div>
 
         {/* 🪨 The Stepping Stones Path */}

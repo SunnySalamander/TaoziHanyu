@@ -91,7 +91,12 @@ const config: Config = {
         },
         {to: '/fun', label: '好玩🍑', position: 'left'},
         {
-          href: 'https://github.com/facebook/docusaurus',
+          to: '/about',
+          label: 'About',
+          position: 'right'
+        },
+        {
+          href: 'https://github.com/SunnySalamander/TaoziHanyu',
           label: 'GitHub',
           position: 'right',
         },
@@ -101,25 +106,12 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Docs',
+          title: 'Learn Mandarin',
           items: [
             {
-              label: 'Tutorial',
+              label: 'Notes',
               to: '/docs/intro',
             },
-          ],
-        },
-        {
-          title: 'Community',
-          items: [
-            {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-            },
-            {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
-            }
           ],
         },
         {
@@ -131,12 +123,12 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              href: 'https://github.com/SunnySalamander/TaoziHanyu',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Taozi•Hanyu — Built with Docusaurus🦕.`,
     },
     prism: {
       theme: prismThemes.github,

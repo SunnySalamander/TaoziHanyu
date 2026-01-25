@@ -5,7 +5,7 @@ sidebar_position: 1
 
 # The Art of Politeness
 
-In the Living City, social harmony is everything. Directness can sometimes be seen as rude or arrogant. To survive in the **Teahouse**, you need to master two major skills: **Deflecting Compliments** and **Softening Requests**.
+In real-world situations, social harmony is everything. In Chinese culture directness can sometimes be seen as rude or arrogant. To survive in the **Teahouse** (or anywhere!), you need to master two major skills: **Deflecting Compliments** and **Softening Requests**.
 
 ## 1. Accepting Compliments: The Dance of Deflection 💃🏻
 If someone says "Your Mandarin is amazing!", your instinct might be to say "Thank you!" (谢谢).
@@ -27,7 +27,7 @@ It is a polite "dance" where they praise you, and you push the praise away.
 
 ---
 
-## 2. Asking for Help: The "Bāng Wǒ" Sandwich 🥪
+## 2. Asking for Help: "Bāng Wǒ" 🙏
 In English, we often use "Please" to be polite. In Mandarin, while "Please" (请 - Qǐng) exists, it can sometimes feel a bit stiff or formal among friends.
 
 Instead, the magic key to softening a request is **帮我 (Bāng wǒ)**, which means **"Help me..."**

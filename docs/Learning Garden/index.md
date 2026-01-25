@@ -11,7 +11,7 @@ This section of the site is dedicated to learning Mandarin in a structured way l
 
 Here you will be able to work your way through the HSK levels; learning vocabulary and grammar.
 
-To learn about how to be polite and other various cultural nuances, check out the ________ section here.
+To learn about how to be polite and other various cultural nuances, check out the [Living City](/docs/Living%20City/) section.
 
 ## Available Topics
 

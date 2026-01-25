@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Texting Slang (The "Code")
 
-Welcome to the **Night Market**, where people type fast and filters are loose. In the Living City, nobody types out full sentences if they don't have to.
+Welcome to the **Night Market**, where people type fast and filters are loose. In real life, nobody types out full sentences if they don't have to.
 
 Mandarin internet slang often uses numbers (that sound like words) or Pinyin acronyms (to type faster or bypass censors).
 

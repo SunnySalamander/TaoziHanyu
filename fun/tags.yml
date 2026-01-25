@@ -1,19 +1,19 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
+memes:
+  label: Memes 🤣
+  permalink: /memes
+  description: Learning through laughter.
 
-hello:
-  label: Hello
-  permalink: /hello
-  description: Hello tag description
+beginner:
+  label: Beginner 🐣
+  permalink: /beginner
+  description: HSK 1 foundations and basics.
 
-docusaurus:
-  label: Docusaurus
-  permalink: /docusaurus
-  description: Docusaurus tag description
+life:
+  label: Daily Life 🏙️
+  permalink: /life
+  description: Real world Mandarin scenarios.
 
-hola:
-  label: Hola
-  permalink: /hola
-  description: Hola tag description
+hsk1:
+  label: HSK 1 📚
+  permalink: /hsk1
+  description: Vocabulary for the first level.
