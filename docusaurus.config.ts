@@ -47,6 +47,8 @@ const config: Config = {
             'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
         },
         blog: {
+          path: 'fun',           
+          routeBasePath: 'fun',
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
@@ -87,7 +89,7 @@ const config: Config = {
           position: 'left',
           label: 'Notes',
         },
-        {to: '/blog', label: '好玩🍑', position: 'left'},
+        {to: '/fun', label: '好玩🍑', position: 'left'},
         {
           href: 'https://github.com/facebook/docusaurus',
           label: 'GitHub',
@@ -124,8 +126,8 @@ const config: Config = {
           title: 'More',
           items: [
             {
-              label: 'Blog',
-              to: '/blog',
+              label: '好玩🍑',
+              to: '/fun',
             },
             {
               label: 'GitHub',

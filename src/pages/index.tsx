@@ -6,9 +6,9 @@ import styles from './index.module.css';
 
 // 💎 Data: Define your Stepping Stones here
 const Lessons = [
-  { title: '🌱 Learning Garden', path: '/docs/syntax/logic', desc: 'Start your journey here.' },
-  { title: '🍵 Tea Time', path: '/docs/culture/manners', desc: 'Learn the rules of politeness.' },
-  { title: '🌾 田野 The Field', path: '/docs/field/intro', desc: 'Enter the wild world of slang.' },
+  { title: '🌿 Learning Garden', path: '/docs/Learning%20Garden', desc: 'Start your journey here.' },
+  { title: '🍵 Teahouse', path: '/docs/category/teahouse', desc: 'Learn the rules of politeness.' },
+  { title: '🏮Night Market', path: '/docs/category/night-market', desc: 'Enter the wild world of slang.' },
 ];
 
 export default function HomepageFeatures(): ReactElement {

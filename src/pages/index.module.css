@@ -80,7 +80,7 @@
   background: rgba(40, 44, 52, 0.85); /* Dark background like Genshin menu */
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 215, 0, 0.3); /* Subtle Gold Border */
-  border-radius: 20px 4px 20px 4px; /* Asymmetric "Leaf" shape */
+  border-radius: 20px;
   padding: 1.5rem 2rem;
   color: #fff;
   box-shadow: 0 4px 15px rgba(0,0,0,0.3);

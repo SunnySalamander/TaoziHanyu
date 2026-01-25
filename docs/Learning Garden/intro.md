@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-# 🇨🇳 Mandarin Starter Kit: The "Logical" Cheat Sheet
+# Mandarin Learning Cheat Sheet
 **Focus:** Vocabulary, Sentence Building, and Logic
 
 ---
@@ -24,19 +24,25 @@ sidebar_position: 1
 | **好** | **Hǎo** | Good | Also used in "Ni hao" (You Good = Hello). |
 
 ---
+## 2. The Logic of Word Building
+Chinese vocabulary is incredibly logical. Instead of inventing a completely new random word for everything, it often combines simple concepts to create new meanings.
 
-## 2. The "Electric" Vocabulary
-*Chinese builds complex words by combining simple concepts.*
+### Example A: The "Electric" Connection (电)
+The word for **Electricity** is **电 (Diàn)**. Look what happens when you combine it with body parts or actions:
 
-| Character | Pinyin | Meaning | Literal "Building Block" Logic |
+| Character | Pinyin | Meaning | Logic |
 | :--- | :--- | :--- | :--- |
 | **电视** | **Diànshì** | TV | **Electric (电)** + Vision (视) |
 | **电脑** | **Diànnǎo** | Computer | **Electric (电)** + Brain (脑) |
-| **电动车** | **Diàndòng chē** | Electric Car | **Electric** + Moving + Car |
-| **动画** | **Dònghuà** | Anime | **Moving (动)** + Picture (画) |
-| **红茶** | **Hóngchá** | Black Tea | Literally **"Red (红) Tea"** (describes the liquid). |
-| **中国** | **Zhōngguó** | China | "Middle Kingdom" |
-| **加拿大** | **Jiānádà** | Canada | Phonetic sound. |
+| **电动车** | **Diàndòng chē** | E-Bike/Car | **Electric (电)** + Moving (动) + Car (车) |
+
+### Example B: The "Tea" Logic (茶)
+You can also build words by simply adding a descriptor (like a color) in front of a noun.
+
+| Character | Pinyin | Meaning | Logic |
+| :--- | :--- | :--- | :--- |
+| **红茶** | **Hóngchá** | Black Tea | Literally **"Red (红) Tea"** (describes the amber liquid color) |
+| **绿茶** | **Lǜchá** | Green Tea | **Green (绿)** + **Tea (茶)** |
 
 ---
 
@@ -73,7 +79,7 @@ sidebar_position: 1
 
 | Sentence (Hanzi) | Pinyin | Meaning |
 | :--- | :--- | :--- |
-| **你好，我叫 Giselle。** | Nǐ hǎo, wǒ jiào Giselle. | Hello, my name is Giselle. |
+| **你好，我叫 ___。** | Nǐ hǎo, wǒ jiào ___. | Hello, my name is ___. |
 | **我喜欢看动画。** | Wǒ xǐhuān kàn dònghuà. | I like watching anime. |
 | **我要去中国。** | Wǒ yào qù Zhōngguó. | I want to go to China. |
 | **动画是什么意思?** | Dònghuà shì shénme yìsi? | What does "Donghua" mean? |
